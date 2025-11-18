@@ -1,0 +1,51 @@
+<core:FragmentDefinition
+    xmlns="sap.m"
+    xmlns:core="sap.ui.core">
+
+    <Dialog
+        title="Read And Update Student Data"
+        horizontalScrolling="false"
+        verticalScrolling="true"
+        showCloseButton="true"
+        contentWidth="400px">
+
+       <VBox class="sapUiSmallMargin">
+
+		    <Label id="lblRollNum" text="Roll Number" />
+		    <Input id="inpRollNum" value="{selectedRow>/RollNum}" editable="false"/>
+		
+		    <Label id="lblName" text="Name" />
+		    <Input id="inpName" value="{selectedRow>/Name}" />
+		
+		    <Label id="lblClass" text="Class" />
+		    <Input id="inpClass" value="{selectedRow>/Class}" />
+		
+		    <Label id="lblGender" text="Gender" />
+		    <Input id="inpGender" value="{selectedRow>/Gender}" />
+		
+		    <Label id="lblMobile" text="Mobile No" />
+		    <Input id="inpMobile" value="{selectedRow>/MobileNo}" />
+		
+		    <Label id="lblAddress" text="Address" />
+		    <Input id="inpAddress" value="{selectedRow>/Address}" />
+		
+		    <Label id="lblEquipments" text="Equipments" />
+		    <Input id="inpEquipments" value="{selectedRow>/Equipments}" />
+		
+		    <Label id="lblFine" text="Fine" />
+		    <Input id="inpFine" value="{selectedRow>/Fine}" />
+		
+		    <Label id="lblCurrency" text="Currency" />
+		    <Input id="inpCurrency" value="{selectedRow>/Waers}" />
+		
+		</VBox>
+
+        <beginButton>
+            <Button text="Close" press=".onCloseDialog" />
+        </beginButton>
+        <endButton>
+            <Button text="Update" press=".onUpdateDialog" />
+        </endButton>
+
+    </Dialog>
+</core:FragmentDefinition>

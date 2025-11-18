@@ -1,0 +1,10 @@
+<edmx:Edmx xmlns:edmx="http://schemas.microsoft.com/ado/2007/06/edmx"
+	xmlns:m="http://schemas.microsoft.com/ado/2007/08/dataservices/metadata" xmlns:sap="http://www.sap.com/Protocols/SAPData" Version="1.0">
+	<edmx:DataServices m:DataServiceVersion="2.0">
+		<Schema xmlns="http://schemas.microsoft.com/ado/2008/09/edm" Namespace="Z_SPORT_ODATA1_SRV" xml:lang="en" sap:schema-version="1">
+			<EntityType Name="SPORT" sap:content-version="1">
+				<Key><PropertyRef Name="RollNum"/></Key><Property Name="RollNum" Type="Edm.String" Nullable="false" MaxLength="4" sap:unicode="false" sap:label="Roll Number"/><Property Name="Name" Type="Edm.String" MaxLength="20" sap:unicode="false" sap:label="Name"/><Property Name="Class" Type="Edm.String" MaxLength="3" sap:unicode="false" sap:label="class"/><Property Name="Equipments" Type="Edm.String" MaxLength="20" sap:unicode="false" sap:label="Equipments"/><Property Name="Fine" Type="Edm.Decimal" Precision="11" Scale="3" sap:unicode="false" sap:unit="Waers" sap:label="Fine"/><Property Name="Waers" Type="Edm.String" MaxLength="5" sap:unicode="false" sap:label="Currency" sap:semantics="currency-code"/><Property Name="Address" Type="Edm.String" MaxLength="20" sap:unicode="false" sap:label="Address"/><Property Name="MobileNo" Type="Edm.String" MaxLength="10" sap:unicode="false" sap:label="Mobile No"/><Property Name="Gender" Type="Edm.String" MaxLength="1" sap:unicode="false" sap:label="Gender"/></EntityType>
+			<EntityContainer Name="Z_SPORT_ODATA1_SRV_Entities" m:IsDefaultEntityContainer="true" sap:supported-formats="atom json xlsx"><EntitySet Name="SPORTSet" EntityType="Z_SPORT_ODATA1_SRV.SPORT" sap:creatable="false" sap:updatable="false" sap:deletable="false"
+				sap:pageable="false" sap:content-version="1"/></EntityContainer><atom:link xmlns:atom="http://www.w3.org/2005/Atom" rel="self" href="./sap/Z_SPORT_ODATA1_SRV/$metadata"/><atom:link xmlns:atom="http://www.w3.org/2005/Atom" rel="latest-version" href="./sap/Z_SPORT_ODATA1_SRV/$metadata"/></Schema>
+	</edmx:DataServices>
+</edmx:Edmx>

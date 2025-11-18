@@ -1,0 +1,52 @@
+<mvc:View
+    controllerName="com.Z_Sport_Managment_System.controller.View4"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns:core="sap.ui.core"
+    xmlns="sap.m"
+    displayBlock="true">
+
+    <Page title="Create Student Data"
+          showNavButton="true"
+          navButtonPress="onBack">
+        <content>
+            <VBox class="sapUiSmallMargin">
+
+                <Label text="Roll Number" labelFor="rollNum"/>
+                <Input id="rollNum"/>
+
+                <Label text="Name" labelFor="name"/>
+                <Input id="name"/>
+
+                <Label text="Class" labelFor="class"/>
+                <Input id="class"/>
+
+                <Label text="Equipments" labelFor="equipments"/>
+                <Input id="equipments"/>
+
+                <Label text="Fine" labelFor="fine"/>
+                <Input id="fine" type="Number"/>
+
+                <Label text="Currency" labelFor="currency"/>
+                <Input id="currency"/>
+
+                <Label text="Address" labelFor="address"/>
+                <Input id="address"/>
+                
+                <Label text="Mobile No" labelFor="mobile"/>
+				<Input id="mobile" maxLength="10" type="Tel"/>
+
+
+                <Label text="Gender" labelFor="gender"/>
+			    <Select id="gender">
+			        <items>
+			            <core:Item key="M" text="Male" />
+			            <core:Item key="F" text="Female" />
+			            <core:Item key="O" text="Other" />
+			        </items>
+			    </Select>
+
+                <Button text="Save" press="onCreateStudent"/>
+            </VBox>
+        </content>
+    </Page>
+</mvc:View>

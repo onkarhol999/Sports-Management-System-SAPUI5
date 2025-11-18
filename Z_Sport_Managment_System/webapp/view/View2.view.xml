@@ -1,0 +1,45 @@
+<mvc:View
+    controllerName="com.Z_Sport_Managment_System.controller.View2"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    displayBlock="true">
+
+    <Page title="Update Student Data"  
+          showNavButton="true"
+          navButtonPress="onBack">
+        <content>
+            <VBox class="sapUiSmallMargin">
+
+                <Label text="Enter Roll Number" />
+                <Input id="rollNum"/>
+                <Button text="Load Student" press="onLoadStudent"/>
+
+                <Label text="Name" />
+                <Input id="name"/>
+
+                <Label text="Class" />
+                <Input id="class"/>
+
+                <Label text="Equipments" />
+                <Input id="equipments"/>
+
+                <Label text="Fine" />
+                <Input id="fine"/>
+
+                <Label text="Currency" />
+                <Input id="currency"/>
+
+                <Label text="Address" />
+                <Input id="address"/>
+
+                <Label text="Mobile No" />
+                <Input id="mobile"/>
+
+                <Label text="Gender" />
+                <Input id="gender"/>
+
+                <Button text="Update" press="onUpdateStudent"/>
+            </VBox>
+        </content>
+    </Page>
+</mvc:View>

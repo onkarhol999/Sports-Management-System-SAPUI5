@@ -1,0 +1,59 @@
+<mvc:View controllerName="com.Z_Sport_Managment_System.controller.Home"
+          xmlns:mvc="sap.ui.core.mvc"
+          xmlns="sap.m"
+          displayBlock="true">
+    <Page title="Home">
+        <content>
+            <Button text="Get Data" press="onGetData" />
+            <Button text="Update Data" press="onUpdateData" />
+            <Button text="Delete Data" press="onDeleteData" />
+            <Button text="Create Data" press="onCreateData" />
+        </content>
+        
+       <VBox>
+		    <SearchField 
+		        id="searchRollNum"
+		        placeholder="Search by Roll Number"
+		        liveChange="onFilterByRollNum"/>
+		    
+		    <HBox>
+		        <Button text="Sort Roll Number ASC" press="onSortAsc"/>
+		        <Button text="Sort Roll Number DESC" press="onSortDesc"/>
+		    </HBox>
+		    <Table id="sportTable"
+		       items="{sportModel>/sports}"
+		       mode="SingleSelectMaster"
+		       itemPress=".onRowSelect">
+		
+		    <columns>
+		        <Column><Text text="Roll Number" /></Column>
+		        <Column><Text text="Name" /></Column>
+		        <Column><Text text="Class" /></Column>
+		        <Column><Text text="Gender" /></Column>
+		        <Column><Text text="Mobile No" /></Column>
+		        <Column><Text text="Address" /></Column>
+		        <Column><Text text="Equipments" /></Column>
+		        <Column><Text text="Fine" /></Column>
+		        <Column><Text text="Currency" /></Column>
+		    </columns>
+		
+		    <items>
+		        <ColumnListItem type="Active">
+		            <cells>
+		                <Text text="{sportModel>RollNum}" />
+		                <Text text="{sportModel>Name}" />
+		                <Text text="{sportModel>Class}" />
+		                <Text text="{sportModel>Gender}" />
+		                <Text text="{sportModel>MobileNo}" />
+		                <Text text="{sportModel>Address}" />
+		                <Text text="{sportModel>Equipments}" />
+		                <Text text="{sportModel>Fine}" />
+		                <Text text="{sportModel>Waers}" />
+		            </cells>
+		        </ColumnListItem>
+		    </items>
+		</Table>
+
+		</VBox>
+    </Page>
+</mvc:View>

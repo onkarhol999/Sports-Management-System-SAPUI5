@@ -1,0 +1,48 @@
+<mvc:View
+    controllerName="com.Z_Sport_Managment_System.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    displayBlock="true">
+
+    <Page 
+          title="Get Student Data"
+          showNavButton="true"
+          navButtonPress="onBack"
+          >
+        <content>
+            <Label text="Enter Student Roll Number" labelFor="rollNum"/>
+            <Input id="rollNum"/>
+            <Button text="Submit" press="onGetStudentData" />
+
+          <VBox id="studentVBox">
+		    <Label text="Roll Number:" />
+		    <Text id="rollN" text="{student>RollNum}" />
+		
+		    <Label text="Name:" />
+		    <Text id="name" text="{student>Name}" />
+		
+		    <Label text="Class:" />
+		    <Text id="class" text="{student>Class}" />
+		
+		    <Label text="Equipments:" />
+		    <Text id="equi" text="{student>Equipments}" />
+		
+		    <Label text="Fine:" />
+		    <Text id="fine" text="{student>Fine}" />
+		
+		    <Label text="Currency:" />
+		    <Text id="curr" text="{student>Waers}" />
+		
+		    <Label text="Address:" />
+		    <Text id="add" text="{student>Address}" />
+		
+		    <Label text="Mobile No:" />
+		    <Text id="mobn" text="{student>MobileNo}" />
+		
+		    <Label text="Gender:" />
+		    <Text id="gen" text="{student>Gender}" />
+		</VBox>
+
+        </content>
+    </Page>
+</mvc:View>

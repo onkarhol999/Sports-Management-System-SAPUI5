@@ -1,0 +1,16 @@
+<mvc:View
+    controllerName="com.Z_Sport_Managment_System.controller.View3"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    displayBlock="true">
+
+    <Page title="Delete Student Data" 
+          showNavButton="true"
+          navButtonPress="onBack">
+        <content>
+        	 <Label text="Enter Student Roll Number" labelFor="rollNum"/>
+            <Input id="rollNum"/>
+            <Button text="Delete" press="onDeleteStudentData" />
+        </content>
+    </Page>
+</mvc:View>
